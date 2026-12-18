@@ -1,5 +1,5 @@
 /*
- * CONFIGURACIÓN DE PUBLICACIÓN — TREKKIÑUELA POWER
+ * CONFIGURACIÓN DE PUBLICACIÓN — TREKKIÑUELA
  * Modifica este único archivo para habilitar las inscripciones y mostrar la cuota.
  * Ejemplo: registrationUrl: 'https://docs.google.com/forms/d/e/.../viewform'
  * No introduzcas aquí claves privadas ni datos personales.
